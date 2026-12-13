@@ -25,6 +25,9 @@ Electronic Engineering, Gachon University. I build embedded systems, wireless-co
 | [change-your-car](https://github.com/PSH020408/change-your-car) | F1 setup and race-strategy simulator on real telemetry ([live demo](https://change-your-car.onrender.com)) | Lap-change MAE 0.474 s vs 0.659 s for a no-change baseline |
 | [Bird-Classification-MPS](https://github.com/PSH020408/Bird-Classification-MPS) | 200-species bird classification with a confidence-gated ensemble and TTA | Macro F1 0.9079, fifth of 18 displayed entries |
 | [PokerTrainer](https://github.com/PSH020408/PokerTrainer) | Offline iPhone poker game with an in-hand coach | 78 passing core tests; 500-hand save / restore checks |
+| [Embedded-IoT-Labs](https://github.com/PSH020408/Embedded-IoT-Labs) | Raspberry Pi labs: GPIO, PWM, SPI ADC, motors, displays, BLE and cloud control | 22 lab programs; 19 desktop tests run without the board |
+| [DeepLearning-Coursework](https://github.com/PSH020408/DeepLearning-Coursework) | CNN, RNN and LSTM labs in PyTorch on Apple Silicon | MNIST 94.68% → 99.37% by changing which layers train |
+| [Data-Structures-C](https://github.com/PSH020408/Data-Structures-C) | Seven C programs from dynamic arrays to red-black trees and graph algorithms | All seven pass sanitizer-checked tests |
 
 ## Tools
 
